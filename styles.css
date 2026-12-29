@@ -11,7 +11,7 @@
   --gold-glow: rgba(232,173,26,0.06);
   --text: #eaeaea;
   --text-secondary: #8a8f9e;
-  --text-muted: #5c6070;
+  --text-muted: #8a8f9e;
   --white: #ffffff;
 }
 
@@ -475,6 +475,68 @@ footer {
 
 .footer-links a:hover { color: var(--gold); }
 
+.footer-nap {
+  max-width: 1080px;
+  margin: 20px auto 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  line-height: 1.7;
+  font-style: normal;
+}
+
+.footer-nap a {
+  color: var(--text-secondary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.footer-nap a:hover { color: var(--gold); }
+
+.related-services {
+  margin-top: 48px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border);
+}
+
+.related-services h2 {
+  margin-top: 0;
+}
+
+.related-services ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-top: 12px;
+}
+
+.related-services ul li {
+  padding: 0;
+}
+
+.related-services ul li::before { display: none; }
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  background: var(--gold);
+  color: var(--bg);
+  padding: 8px 12px;
+  z-index: 200;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.skip-link:focus { left: 8px; }
+
+noscript .fade-in,
+.fade-in.no-js {
+  opacity: 1;
+  transform: none;
+}
+
 /* ─── WHATSAPP FLOAT ─── */
 .wa-float {
   position: fixed;
@@ -694,7 +756,7 @@ footer {
   border-color: var(--border-hover);
 }
 
-.about-card h4 {
+.about-card h3 {
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--white);
@@ -704,7 +766,7 @@ footer {
   gap: 10px;
 }
 
-.about-card h4 svg {
+.about-card h3 svg {
   width: 16px;
   height: 16px;
   stroke: var(--gold);
@@ -926,7 +988,8 @@ footer {
 
 .page-content a {
   color: var(--gold);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .page-content a:hover { text-decoration: underline; }
@@ -981,6 +1044,7 @@ footer {
   background: var(--bg-surface);
 }
 
+.service-card-link h2,
 .service-card-link h3 {
   font-size: 1.1rem;
   font-weight: 600;
@@ -1213,6 +1277,8 @@ footer {
   color: var(--gold);
   font-size: 0.88rem;
   font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 #boletin-reciente {
@@ -1319,6 +1385,8 @@ footer {
   }
 
   .footer-left .sep { display: none; }
+
+  .footer-nap { text-align: center; }
 }
 
 @media (max-width: 600px) {
