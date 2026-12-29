@@ -17,6 +17,9 @@ Datos de contacto:
 - [Asesoría financiera](https://bs-asesores.co/servicios/asesoria-financiera): valoración de empresas y proyectos, planeación financiera, coberturas cambiarias.
 - [Outsourcing de nómina](https://bs-asesores.co/servicios/outsourcing-nomina): liquidación de salarios, prestaciones sociales, seguridad social y parafiscales.
 - [Registro mercantil](https://bs-asesores.co/servicios/registro-mercantil): constitución de SAS, renovación de matrícula mercantil, reformas estatutarias ante la Cámara de Comercio.
+- [Derecho laboral](https://bs-asesores.co/servicios/derecho-laboral): contratos, reglamento interno, procesos disciplinarios, liquidaciones y Ley 2466 de 2025 para empleadores.
+- [Constitución de SAS](https://bs-asesores.co/servicios/constitucion-de-sas): pasos, documentos y tarifas de cámara para crear una SAS ante la Cámara de Comercio Aburrá Sur.
+- [Declaración de renta](https://bs-asesores.co/servicios/declaracion-de-renta): topes para personas naturales, documentos y plazos ante la DIAN.
 - [Todos los servicios](https://bs-asesores.co/servicios)
 
 ## Zonas de atención
@@ -28,4 +31,5 @@ Datos de contacto:
 
 ## Boletines
 - [Boletines tributarios y normativos](https://bs-asesores.co/boletines)
+- [Calendario tributario 2027 en Envigado](https://bs-asesores.co/boletines/calendario-tributario-2027-envigado)
 - [Decretos 1413 y 1419 de 2026: alivios tributarios tras el sismo del 10 de agosto](https://bs-asesores.co/boletines/decretos-1413-1419-2026)
